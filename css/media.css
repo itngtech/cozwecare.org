@@ -1,0 +1,206 @@
+
+/*==========  Mobile First Method  ==========*/
+ 
+/* Custom, iPhone Retina */
+@media only screen and (min-width : 320px){
+    .logo img {
+        background: url(../images/logo-cozwecare.png) no-repeat;
+    }
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (min-width : 480px){
+
+}
+
+/* Large Screen Devices, Tablets */
+@media only screen and (max-width : 736px){
+    
+}
+
+/* Small Devices, Tablets */
+@media only screen and (min-width : 768px){
+    
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (min-width : 992px){
+
+}
+
+@media only screen and (min-width : 1024px){
+    
+}
+
+/* Large Devices, Wide Screens */
+@media only screen and (min-width : 1200px){
+    
+} 
+ 
+/*==========  Non-Mobile First Method  ==========*/
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width : 1200px){
+
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width : 1024px){
+    .slider-slideshow {
+        width: 62%;
+    }
+    .slider #main-slider .img-circle {
+        width: 200px;
+        height: 200px;
+        margin-top: 40px;
+    }
+    .slider #main-slider .item .slide-text {
+        width: 240px;
+        top: 20px;
+        right: 70px;
+    }
+    .slider #main-slider .item .slide-text h3 {
+        font-size: 35px;
+    }
+    .slider #main-slider .item .slide-text h2 {
+        font-size: 26px;
+    }
+    .slider #main-slider .owl-pagination {
+        bottom: 0;
+        left: 273px;
+    }
+    .owl-carousel .owl-wrapper-outer {
+        height: 290px;
+    }
+    .slider-widget {
+        width: 38%;
+    }
+    .footer .col-md-3 {
+        padding-left: 0;
+    }
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width : 992px){
+    .nav > li > a {
+        padding: 5px 8px;
+    }
+    .slider-slideshow {
+        width: 53%;
+    }    
+    .owl-carousel .owl-wrapper-outer {
+        height: 297px;
+    }
+    .slider #main-slider .img-circle {
+        width: 200px;
+        height: 200px;
+        margin-top: 0;
+    }
+    .slider #main-slider .item {
+        margin-left: 85px;
+    }
+    .slider #main-slider .item .slide-text {
+        width: 355px;
+        top: 200px;
+        right: 20px;
+    }
+    .slider #main-slider .item .slide-text h2 {
+        font-size: 20px;
+    }
+    .slider #main-slider .item .slide-text h3 {
+        font-size: 24px;
+    }
+    .slider #main-slider .item .slide-text p {
+        display: none;
+    }
+    .slider-widget {
+        width: 47%;
+    }
+    .slider #main-slider .owl-pagination {
+        left: 40%;
+    }
+    .iaa-team .row .text-center h3 {
+        font-size: 16px;
+    }
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width : 768px){
+    .box-clinic {
+        height: 135px;
+    }    
+    .featured {
+        margin-bottom: 10px;
+    }
+    .footer {
+        margin-top: 10px;
+    }
+}
+
+/* Large Screen Devices, Tablets */
+@media only screen and (max-width : 736px){
+    .col-xs-0 {
+        display: none;
+    }
+    .navbar {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+    .navbar-toggle {
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+    .navbar-toggle span {
+        background: #ffffff;
+    }
+    .navbar-nav * {
+        font-size: 13px;
+    }
+    .navbar-nav .open .dropdown-menu li a {
+        color: #ffffff;
+    }
+    .navbar-nav .open.active .dropdown-menu li a {
+        color: #003D72;
+    }
+    .navbar-nav .open .dropdown-menu li.active a {
+        color: #ffffff;
+    }
+    
+    .slider-slideshow {
+        display: none;
+    }
+    .slider-widget {
+        float: none;
+        width: 100%;
+    }
+    .box-yellow h3, .box-green h3 {
+        display: block;
+        margin: 15px 0 0;
+        width: 100%;
+    }
+    .box-yellow span, .box-green span {
+        display: block;
+        width: 100%;
+    }
+    .divider-line {
+        border-top: 1px solid #cccccc;
+        margin: 5px auto 10px;
+        width: 90%;
+    }
+    .footer .inline-list {
+        margin: 0 0 20px;
+        padding: 0;
+    }
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width : 480px){
+    .content h1 {
+        font-size: 28px;
+    }
+}
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width : 320px){    
+    
+}
